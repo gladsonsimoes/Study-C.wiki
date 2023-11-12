@@ -4,7 +4,7 @@
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Constantes"> Constantes </a>
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Obter-dados-do-teclado"> Obter dados do teclado | scanf </a>
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Operadores"> Operadores </a>
-- #### <a href="Content/src/05_DecisionStructure"> Estrutura de decisao </a>
+- #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Estrutura-de-decis%C3%A3o"> Estrutura de decisao </a>
 - #### <a href="Content/src/06_Vector"> Vetor </a>
 - #### <a href="Content/src/07_RepeatingLoop/"> Laço de Repetição </a>
 
