@@ -1,3 +1,5 @@
+## Operadores Aritmético:
+
 ~~~c
 #include <stdio.h>
 #include <stdlib.h>
@@ -75,3 +77,11 @@ void main()
     system("pause");
 }
 ~~~
+
+## Operadores de incremento e decremento:
+
+## Operadores relacionais:
+
+## Operadores Lógicos:
+
+## Operadores Bit a Bit:
