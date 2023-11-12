@@ -1,7 +1,7 @@
 
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Impress%C3%A3o"> Imprimir | PRINTF - PUTS  </a>
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Variaveis"> Variaveis </a>
-- #### <a href=""> Constantes </a>
+- #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Constantes"> Constantes </a>
 - #### <a href="Content/src/03_Scanf/Scanf.c"> Digitar no teclado </a>
 - #### <a href="Content/src/04_Operators/Operators.c"> Operadores </a>
 - #### <a href="Content/src/05_DecisionStructure"> Estrutura de decisao </a>
