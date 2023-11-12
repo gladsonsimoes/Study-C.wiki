@@ -1,5 +1,5 @@
 
-- #### <a href="https://github.com/gladsonsimoes/Study-C/blob/main/Content/src/01_Printf_and_puts/HelloWorld.c"> Imprimir | PRINTF - PUTS  </a>
+- #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Impress%C3%A3o"> Imprimir | PRINTF - PUTS  </a>
 - #### <a href="Content/src/02_Variables/"> Variaveis </a>
 - #### <a href="Content/src/03_Scanf/Scanf.c"> Digitar no teclado </a>
 - #### <a href="Content/src/04_Operators/Operators.c"> Operadores </a>
