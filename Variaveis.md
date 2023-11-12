@@ -1,6 +1,6 @@
 ## Variaveis 
 
-### Em C temos os seguintes tipos bsicos de variáveis:
+### tipos básicos de variáveis:
 
 | Var Type | bytes | Var Value |
 |--- |--- |--- |
@@ -26,7 +26,8 @@
 | unsigned long int | 32 | 0 a 4.294.967.295 |
 | long double | 80 | Dez dígitos de precisão |
 
-<hr>
+---
+
 ## Utilizando as variaveis:
 
 ~~~c
