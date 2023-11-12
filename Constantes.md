@@ -3,7 +3,7 @@ a diferença entre os dois é a forma que você irá precisar conversar com o pr
 
 - #define : é um tipo de constante para conversar diretamente com pré-processador
 
-Usando a constante define:
+Usando a constante como <b> #define </b>:
 ~~~c
 #include <stdio.h>
 #include <stdlib.h>
