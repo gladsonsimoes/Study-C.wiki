@@ -6,5 +6,5 @@
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Operadores"> Operadores </a>
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Estrutura-de-decis%C3%A3o"> Estrutura de decisao </a>
 - #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/Vetores"> Vetor </a>
-- #### <a href="Content/src/07_RepeatingLoop/"> Laço de Repetição </a>
+- #### <a href="https://github.com/gladsonsimoes/Study-C/wiki/La%C3%A7o-de-Repeti%C3%A7%C3%A3o"> Laço de Repetição </a>
 
