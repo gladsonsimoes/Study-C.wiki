@@ -2,13 +2,14 @@ Bem vindo ao meu Wiki Study-C , aqui é minhas anotações sobre a linguagem C q
 
 <h4>
 
-- <a href="https://github.com/gladsonsimoes/Study-C/blob/main/Content/src/01_Printf_and_puts/HelloWorld.c"> Imprimir | PRINTF - PUTS  </a>
-- <a href="Content/src/02_Variables/"> Variaveis </a><br>
-- <a href="Content/src/03_Scanf/Scanf.c"> Digitar no teclado </a><br>
-- <a href="Content/src/04_Operators/Operators.c"> Operadores </a><br>
-- <a href="Content/src/05_DecisionStructure"> Estrutura de decisao </a><br>
-- <a href="Content/src/06_Vector"> Vetor </a><br>
-- <a href="Content/src/07_RepeatingLoop/"> Laço de Repetição </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Impress%C3%A3o"> Imprimir | PRINTF - PUTS  </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Variaveis"> Variaveis </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Constantes"> Constantes </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Obter-dados-do-teclado"> Obter dados do teclado | scanf </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Operadores"> Operadores </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Estrutura-de-decis%C3%A3o"> Estrutura de decisao </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/Vetores"> Vetor </a>
+- <a href="https://github.com/gladsonsimoes/Study-C/wiki/La%C3%A7o-de-Repeti%C3%A7%C3%A3o"> Laço de Repetição </a>
 
 </h4>
 
