@@ -1,6 +1,6 @@
 ## Variaveis 
 
-### tipos básicos de variáveis:
+### tipos de dados básicos das variáveis:
 
 | Var Type | bytes | Var Value |
 |--- |--- |--- |
@@ -28,7 +28,23 @@
 
 ---
 
-## Utilizando as variaveis:
+## Inicialização das variáveis:
+
+Você pode inicializar de duas formas as variaveis:
+
+atribuindo um valor
+~~~c
+tipo nome_da_variavel = valor;
+~~~
+ou
+deixando uma variavel sem valor (depois chamando no código)
+~~~c
+dataType nome_da_variavel;
+~~~
+
+---
+
+abaixo estão todos os tipo das variaveis:
 
 ~~~c
 #include <stdio.h>
@@ -67,8 +83,7 @@ void main()
 ~~~
 
 
-## Colocando valores na variavel:
-
+## Atribuindo valores na variavel:
 
 ~~~c
 #include <stdio.h>
