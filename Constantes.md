@@ -1,4 +1,4 @@
-na linguagem C temos duas formas de declarar uma constante que é pelo <b> $define </b> ou pelo <b> const </b>
+na linguagem C temos duas formas de declarar uma constante que é pelo <b> #define </b> ou pelo <b> const </b>
 a diferença entre os dois é a forma que você irá precisar conversar com o processador
 
 - #define : é um tipo de constante para conversar diretamente com pré-processador
