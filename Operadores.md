@@ -104,8 +104,8 @@ void main()
 | Simbolo | função |
 | --- | --- |
 | & | AND |
-| | | OR |
 | ^  | OR (Excluivo (XOR)) |
 | ~ | Complemento de um
 | >> | Deslocamento à esquerda
 | << | Deslocamento à direita
+` | ` funciona com OR
