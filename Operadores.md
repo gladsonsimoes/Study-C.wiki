@@ -82,6 +82,21 @@ void main()
 
 ## Operadores relacionais:
 
+| Simbolo | O que faz |
+| --- | --- |
+| > | Maiorque |
+| >= | Maior que ou igual
+| < | Menor que
+| <= | Menor que ou igual 
+| == | igual 
+| != | diferente
+
 ## Operadores Lógicos:
+
+| Simbolo | função |
+| --- | --- |
+|  &&  | And |
+| !! | OR |
+| ! | NOT | 
 
 ## Operadores Bit a Bit:
