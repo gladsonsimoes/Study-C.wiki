@@ -100,3 +100,12 @@ void main()
 | ! | NOT | 
 
 ## Operadores Bit a Bit:
+
+| Simbolo | função |
+| --- | --- |
+| & | AND |
+| | | OR |
+| ^  | OR (Excluivo (XOR)) |
+| ~ | Complemento de um
+| >> | Deslocamento à esquerda
+| << | Deslocamento à direita
