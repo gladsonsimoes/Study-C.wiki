@@ -37,9 +37,9 @@ atribuindo um valor
 tipo nome_da_variavel = valor;
 ~~~
 ou
-deixando uma variavel sem valor (depois chamando no código)
+uma variavel sem nenhum valor
 ~~~c
-dataType nome_da_variavel;
+tipo nome_da_variavel;
 ~~~
 
 ---
